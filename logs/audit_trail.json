@@ -1,0 +1,154 @@
+[
+  {
+    "timestamp": "2026-03-29T13:56:00.938385",
+    "agent": "OrchestratorAgent",
+    "action": "Planning workflow",
+    "status": "running",
+    "detail": "Problem: Extract meeting action items and create tasks...",
+    "reason": ""
+  },
+  {
+    "timestamp": "2026-03-29T13:56:08.675754",
+    "agent": "OrchestratorAgent",
+    "action": "Plan generated",
+    "status": "success",
+    "detail": "6 steps planned",
+    "reason": ""
+  },
+  {
+    "timestamp": "2026-03-29T13:56:08.693133",
+    "agent": "MeetingAgent",
+    "action": "Workflow planned",
+    "status": "info",
+    "detail": "6 steps generated",
+    "reason": ""
+  },
+  {
+    "timestamp": "2026-03-29T13:56:08.715965",
+    "agent": "MeetingAgent",
+    "action": "Workflow planned",
+    "status": "info",
+    "detail": "6 steps generated",
+    "reason": ""
+  },
+  {
+    "timestamp": "2026-03-29T13:56:08.736210",
+    "agent": "MeetingAgent",
+    "action": "Meeting transcript received",
+    "status": "info",
+    "detail": "63 words | 4 participants",
+    "reason": ""
+  },
+  {
+    "timestamp": "2026-03-29T13:56:08.761000",
+    "agent": "MeetingAgent",
+    "action": "Extracting action items via LLM",
+    "status": "running",
+    "detail": "",
+    "reason": ""
+  },
+  {
+    "timestamp": "2026-03-29T13:56:15.514140",
+    "agent": "MeetingAgent",
+    "action": "Action items extracted",
+    "status": "success",
+    "detail": "6 items found",
+    "reason": ""
+  },
+  {
+    "timestamp": "2026-03-29T13:56:15.545239",
+    "agent": "MeetingAgent",
+    "action": "Ambiguous item flagged: 'Write release notes'",
+    "status": "human_needed",
+    "detail": "No one explicitly volunteered or was assigned. Multiple people could own this.",
+    "reason": "Agent will NOT guess \u2014 awaiting human clarification"
+  },
+  {
+    "timestamp": "2026-03-29T13:56:15.572564",
+    "agent": "MeetingAgent",
+    "action": "Ambiguous item flagged: 'Set up client demo environment'",
+    "status": "human_needed",
+    "detail": "Task was mentioned but no owner was assigned during the meeting.",
+    "reason": "Agent will NOT guess \u2014 awaiting human clarification"
+  },
+  {
+    "timestamp": "2026-03-29T13:56:15.600880",
+    "agent": "MeetingAgent",
+    "action": "Pending human input: 'Write release notes'",
+    "status": "pending",
+    "detail": "Skipping task creation until owner confirmed",
+    "reason": ""
+  },
+  {
+    "timestamp": "2026-03-29T13:56:15.630478",
+    "agent": "MeetingAgent",
+    "action": "Pending human input: 'Set up client demo environment'",
+    "status": "pending",
+    "detail": "Skipping task creation until owner confirmed",
+    "reason": ""
+  },
+  {
+    "timestamp": "2026-03-29T13:56:15.650162",
+    "agent": "MeetingAgent",
+    "action": "Creating tasks in project tracker",
+    "status": "running",
+    "detail": "",
+    "reason": ""
+  },
+  {
+    "timestamp": "2026-03-29T13:56:17.220861",
+    "agent": "MeetingAgent",
+    "action": "Task created: 69C8E22A",
+    "status": "success",
+    "detail": "Complete API integration for payment module \u2192 Rohan",
+    "reason": ""
+  },
+  {
+    "timestamp": "2026-03-29T13:56:18.930738",
+    "agent": "MeetingAgent",
+    "action": "Task created: 69C8E22C",
+    "status": "success",
+    "detail": "Send updated wireframes for checkout flow \u2192 Deepika",
+    "reason": ""
+  },
+  {
+    "timestamp": "2026-03-29T13:56:20.656309",
+    "agent": "MeetingAgent",
+    "action": "Task created: 69C8E22E",
+    "status": "success",
+    "detail": "Start regression testing after API is ready \u2192 Siddharth",
+    "reason": ""
+  },
+  {
+    "timestamp": "2026-03-29T13:56:22.293146",
+    "agent": "MeetingAgent",
+    "action": "Task created: 69C8E22F",
+    "status": "success",
+    "detail": "Update product roadmap doc on Confluence \u2192 Rohan",
+    "reason": ""
+  },
+  {
+    "timestamp": "2026-03-29T13:56:22.315888",
+    "agent": "MeetingAgent",
+    "action": "Sending meeting summary to all participants",
+    "status": "running",
+    "detail": "",
+    "reason": ""
+  },
+  {
+    "timestamp": "2026-03-29T13:56:26.674315",
+    "agent": "MeetingAgent",
+    "action": "Summary email sent",
+    "status": "success",
+    "detail": "To: Ananya, Rohan, Deepika, Siddharth",
+    "reason": ""
+  },
+  {
+    "timestamp": "2026-03-29T13:56:26.698237",
+    "agent": "MeetingAgent",
+    "action": "Meeting processing complete",
+    "status": "done",
+    "detail": "4 tasks created | 2 pending human input",
+    "reason": ""
+  }
+]
