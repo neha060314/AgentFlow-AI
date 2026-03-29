@@ -3,7 +3,7 @@
 **ET AI Hackathon 2026 — Track 2: Agentic AI for Autonomous Enterprise Workflows**
 ---
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-agentflow.streamlit.app-0D9488?style=for-the-badge&logo=streamlit)](https://agentflow.streamlit.app)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-agentflow-ai.streamlit.app-0D9488?style=for-the-badge&logo=streamlit)](https://agentflow-ai.streamlit.app)
 
 ---
 
@@ -166,7 +166,7 @@ AgentFlow AI is different in four ways:
 
 ---
 
-[🌐 Live Demo](https://agentflow.streamlit.app) 
+[🌐 Live Demo](https://agentflow-ai.streamlit.app) 
 
 ---
 
